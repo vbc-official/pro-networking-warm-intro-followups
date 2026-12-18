@@ -1,0 +1,17 @@
+{
+  "name": "pro-networking-warm-intro-followups",
+  "displayName": "Building Authentic Professional Relationships and Warm Follow-Ups (Xây dựng quan hệ chuyên môn chân thành và duy trì kết nối khéo léo)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-networking-warm-intro-followups",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building Authentic Professional Relationships and Warm Follow-Ups | Xây dựng quan hệ chuyên môn chân thành và duy trì kết nối khéo léo - Thiết lập hệ thống kết nối mạng lưới ưu tiên",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-networking-warm-intro-followups (Xây dựng quan hệ chuyên môn chân thành và duy trì kết nối khéo léo) to my current task",
+    "Validate inputs and checklist for pro-networking-warm-intro-followups"
+  ]
+}
